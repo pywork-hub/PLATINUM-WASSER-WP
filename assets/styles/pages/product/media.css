@@ -1,0 +1,268 @@
+@media (max-width: 1600px) {
+	.card__heading {
+		font-size: 26px;
+	}
+	.card__price-current {
+		font-size: 24px;
+	}
+	.card__price-sale {
+		font-size: 18px;
+	}
+	.card__media {
+		min-width: 600px;
+		max-width: 600px;
+	}
+	.card__gallery-item {
+		min-height: 600px;
+		max-height: 600px;
+	}
+	.card__info-tab {
+		font-size: 15px;
+	}
+}
+
+@media (max-width: 1400px) {
+	.catalog__products {
+		gap: 15px;
+	}
+	.catalog__product {
+		max-width: calc(100% / 5 - 12px);
+	}
+}
+
+@media (max-width: 1200px) {
+	.card__heading {
+		font-size: 22px;
+	}
+	.card__price-current {
+		font-size: 22px;
+	}
+	.card__price-sale {
+		font-size: 16px;
+	}
+	.card__price-off {
+		font-size: 13px;
+	}
+	.card__info-description,
+	.card__info-characteristics {
+		font-size: 14px;
+	}
+	.card__gallery-prev,
+	.card__gallery-next {
+		width: 45px;
+		height: 45px;
+		font-size: 18px;
+	}
+	.catalog__product {
+		max-width: calc(100% / 4 - 12px);
+	}
+	.card__media {
+		min-width: 500px;
+		max-width: 500px;
+	}
+	.card__gallery-item {
+		min-height: 500px;
+		max-height: 500px;
+	}
+}
+
+@media (max-width: 1000px) {
+	.card__benefits {
+		margin-top: 30px;
+	}
+	.about__description h1 {
+		font-size: 24px;
+	}
+	.about__description h2 {
+		font-size: 22px;
+	}
+	.about__description h3 {
+		font-size: 20px;
+	}
+	.about__description h4 {
+		font-size: 18px;
+	}
+	.about__description h5 {
+		font-size: 16px;
+	}
+	.about__description h6 {
+		font-size: 14px;
+	}
+	.about__group {
+		padding-top: 30px;
+	}
+	.about__list {
+		flex-wrap: wrap;
+		gap: 25px;
+	}
+	.about__list-link {
+		font-size: 14px;
+	}
+	.about__characteristic-label {
+		text-overflow: ellipsis;
+		overflow: hidden;
+		display: block;
+		white-space: nowrap;
+	}
+	.about__characteristic-label,
+	.about__characteristic-value {
+		width: 50%;
+		font-size: 13px;
+	}
+	.card__wrapper {
+		flex-direction: column;
+		gap: 20px;
+	}
+	.card__media {
+		min-width: 600px;
+		max-width: 600px;
+	}
+	.card__gallery-item {
+		min-height: 600px;
+		max-height: 600px;
+	}
+	.card__heading {
+		font-size: 20px;
+		padding: 13px 0;
+	}
+	.card__price-sale {
+		font-size: 17px;
+	}
+	.card__stock {
+		padding-top: 15px;
+	}
+	.card__cart,
+	.card__cart-loader {
+		min-width: 160px;
+		height: 45px;
+		padding: 0 25px;
+	}
+	.card__cart > span {
+		font-size: 14px;
+	}
+	.card__cart > i {
+		font-size: 16px;
+	}
+	.card__foot {
+		padding-top: 15px;
+	}
+	.card__body {
+		padding-top: 18px;
+	}
+	.card__price-sale {
+		font-size: 17px;
+	}
+}
+
+@media (max-width: 850px) {
+	.catalog__product {
+		max-width: calc(100% / 3 - 10px);
+	}
+}
+
+@media (max-width: 800px) {
+	.card__media {
+		min-width: 100%;
+		max-width: 100%;
+		aspect-ratio: 1 / 1;
+	}
+	.card__gallery {
+		height: 100%;
+	}
+	.card__gallery-item {
+		min-height: auto;
+		max-height: none;
+	}
+}
+
+@media (max-width: 600px) {
+	.catalog__products {
+		gap: 10px;
+	}
+	.catalog__product {
+		max-width: calc(50% - 5px);
+	}
+	.card__media {
+		min-width: calc(100% + 32px);
+		max-width: calc(100% + 32px);
+		margin-left: -16px;
+	}
+	.card__gallery-item {
+		border-radius: 0;
+	}
+	.card__gallery-prev,
+	.card__gallery-next {
+		width: 40px;
+		height: 40px;
+		font-size: 16px;
+	}
+	.card__heading {
+		font-size: 18px;
+	}
+	.card__head-box {
+		flex-wrap: wrap;
+		row-gap: 10px;
+		column-gap: 20px;
+	}
+	.card__price-current {
+		font-size: 20px;
+	}
+	.card__price-sale {
+		font-size: 16px;
+	}
+	.card__price-off {
+		font-size: 12px;
+	}
+	.card__body {
+		padding-top: 16px;
+	}
+	.card__variations {
+		padding-top: 17px;
+	}
+	.card__variation {
+		min-width: 90px;
+		max-width: 90px;
+	}
+	.card__info-tab {
+		font-size: 14px;
+	}
+	.card__info-tabs {
+		padding-top: 20px;
+	}
+	.card__reviews {
+		font-size: 13px;
+	}
+	.card__info-tab {
+		padding: 0px 15px 13px;
+	}
+	.card__info-description,
+	.card__info-characteristics {
+		font-size: 13px;
+		margin-top: 15px;
+		padding: 18px;
+	}
+	.catalog__head {
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		column-gap: 20px;
+		row-gap: 10px;
+	}
+	.catalog__more {
+		text-decoration: underline;
+		text-underline-offset: 4px;
+		font-size: 13px;
+	}
+}
+
+@media (max-width: 400px) {
+	.catalog__products {
+		width: calc(100% + 32px);
+		margin-left: -16px;
+		row-gap: 15px;
+		column-gap: 2px;
+	}
+	.catalog__product {
+		max-width: calc(50% - 1px);
+	}
+}

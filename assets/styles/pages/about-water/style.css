@@ -1,0 +1,119 @@
+.head {
+	padding-top: 50px;
+}
+.badges {
+	padding: 100px 0;
+}
+.block {
+	padding: 70px 0;
+}
+.head + .block {
+	padding-top: 50px;
+}
+.block + .block,
+.block + .badges {
+	padding-top: 0;
+}
+.block__heading {
+	padding-bottom: 30px;
+	margin-bottom: 20px;
+	text-align: center;
+	text-transform: uppercase;
+	font-size: 36px;
+	font-weight: 500;
+	border-bottom: 1px solid #eee;
+}
+.block__box {
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+}
+.block__description,
+.block__box > img {
+	width: 100%;
+}
+.block__description {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	font-size: 14px;
+	line-height: 1.8;
+}
+.block__description a {
+	text-decoration: underline;
+	text-underline-offset: 4px;
+	font-weight: 500;
+	transition: color 250ms ease-out;
+}
+.block__description a:hover {
+	color: #575656;
+}
+.block__description h1,
+.block__description h2,
+.block__description h3,
+.block__description h4,
+.block__description h5 {
+	text-transform: uppercase;
+	font-weight: 700;
+}
+.block__description p {
+	word-break: break-word;
+}
+.block__description h1 {
+	font-size: 26px;
+}
+.block__description h2 {
+	font-size: 22px;
+}
+.block__description h3 {
+	font-size: 18px;
+}
+.block__description h4 {
+	font-weight: 500;
+	font-size: 16px;
+}
+.block__description h5 {
+	font-size: 14px;
+}
+.block__description ol,
+.block__description ul {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 8px;
+}
+.block__description ul li {
+	margin-left: 17px;
+	list-style: outside;
+}
+.block__description ol li {
+	margin-left: 20px;
+}
+.block__description ol li {
+	list-style-type: decimal;
+	list-style-position: outside;
+}
+.block__subheading {
+	max-width: 750px;
+	text-align: center;
+	font-size: 30px;
+	margin: 0 auto 40px;
+}
+.badges__list {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 30px;
+}
+.badges__item {
+	width: calc(100% / 6 - 25px);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.badges__item-heading {
+	text-align: center;
+	font-size: 24px;
+	font-weight: 500;
+	margin-top: 20px;
+}

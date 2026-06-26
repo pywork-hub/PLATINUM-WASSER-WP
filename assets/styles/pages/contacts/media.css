@@ -1,0 +1,24 @@
+@media (max-width: 1000px) {
+	.contact {
+		padding: 50px 0;
+	}
+	.box {
+		flex-direction: column;
+		gap: 20px;
+	}
+	.about,
+	.form {
+		width: 100%;
+	}
+	.heading {
+		font-size: 30px;
+		padding-bottom: 25px;
+		margin-bottom: 25px;
+	}
+}
+
+@media (max-width: 400px) {
+	.heading {
+		font-size: 26px;
+	}
+}

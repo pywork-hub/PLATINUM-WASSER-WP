@@ -1,0 +1,31 @@
+.catalog {
+	padding: 50px 0 100px;
+}
+.catalog__heading {
+	margin: 50px 0 30px;
+}
+.catalog__posts {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-column-gap: 30px;
+	grid-row-gap: 60px;
+}
+.catalog__load {
+	font-size: 14px;
+	cursor: pointer;
+	min-width: 200px;
+	width: fit-content;
+	height: 45px;
+	margin: 30px auto 0;
+	border-radius: 4px;
+	align-items: center;
+	justify-content: center;
+	text-transform: uppercase;
+}
+.catalog__load:not(.hidden) {
+	display: flex;
+}
+.catalog__loader > svg {
+	width: 24px;
+	height: 24px;
+}

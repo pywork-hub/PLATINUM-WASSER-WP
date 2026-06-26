@@ -1,0 +1,103 @@
+section.single {
+	padding: 50px 0 100px;
+}
+.single__heading {
+	margin: 40px 0 30px;
+}
+.single__thumbnail {
+	max-width: 850px;
+	width: 100%;
+}
+.single__thumbnail > img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+	border-radius: 8px;
+	aspect-ratio: 16 / 10;
+}
+.single__content {
+	padding-top: 30px;
+	font-size: 15px;
+}
+.single__terms {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.single__term {
+	padding: 6px 15px;
+	border-radius: 5px;
+	background-color: #575656;
+	color: #fff;
+}
+.single__body {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	line-height: 1.8;
+	padding: 30px 0;
+}
+.single__body a {
+	text-decoration: underline;
+	text-underline-offset: 4px;
+	font-weight: 500;
+	transition: color 250ms ease-out;
+}
+.single__body a:hover {
+	color: #575656;
+}
+.single__body h2,
+.single__body h3,
+.single__body h4,
+.single__body h5 {
+	text-transform: uppercase;
+	font-weight: 700;
+}
+.single__body p {
+	word-break: break-word;
+}
+.single__body h2 {
+	font-size: 25px;
+}
+.single__body h3 {
+	font-size: 16px;
+}
+.single__body h4 {
+	font-weight: 500;
+	font-size: 14px;
+}
+.single__body h5 {
+	font-size: 12px;
+}
+.single__body ol,
+.single__body ul {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 8px;
+}
+.single__body ul li {
+	margin-left: 17px;
+	list-style: outside;
+}
+.single__body ol li {
+	margin-left: 20px;
+}
+.single__body ol li {
+	list-style-type: decimal;
+	list-style-position: outside;
+}
+.single__share {
+	margin-top: 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	font-weight: 500;
+}
+.single__share .heateor_sss_sharing_ul {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 5px;
+}
